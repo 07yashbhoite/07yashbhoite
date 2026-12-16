@@ -1,4 +1,4 @@
-[<div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:4c1d95,100:6366f1&height=200&section=header&text=Yash%20Bhoite&fontSize=56&fontColor=e0e7ff&fontAlignY=42" width="100%" alt="Yash Bhoite" />
 
@@ -11,8 +11,9 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/yash-bhoite/"><img src="https://img.shields.io/badge/LinkedIn-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:yashbhoite07@gmail.com"><img src="https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://yashbhoite07.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-4c1d95?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yash-bhoite/"><img src="https://img.shields.io/badge/LinkedIn-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yashbhoite07@gmail.com"><img src="https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p>
@@ -270,10 +271,6 @@ Supported data-driven applications through database design and query engineering
 
 ---
 
-
-
----
-
 ## Contribution Snake
 
 <div align="center">
@@ -317,6 +314,7 @@ Open To:
 
 <div align="center">
 
+<a href="https://yashbhoite07.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:yashbhoite07@gmail.com"><img src="https://img.shields.io/badge/Gmail-4c1d95?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/yash-bhoite/"><img src="https://img.shields.io/badge/LinkedIn-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/07yashbhoite"><img src="https://img.shields.io/badge/GitHub-7c3aed?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -332,4 +330,3 @@ Open To:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:4c1d95,100:0d1117&height=140&section=footer" width="100%" alt="footer" />
 
 </div>
-](https://yashbhoite07.netlify.app/)
